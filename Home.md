@@ -47,12 +47,12 @@ Welcome to the HyApples plugin's page. Here it will be listed all the functions 
 
 **data:** Use this only if you are below _1.13_ server version.
 
-* STAINED_GLASS_PANE:14 
+* GOLDEN_APPLE:1 
 
 ```
-    material: STAINED_GLASS_PANE 
+    material: GOLDEN_APPLE
 
-    data: 14
+    data: 1
 ```
 
 **thunder:** If the value is set to true, a thunder will spawn on player's location.
